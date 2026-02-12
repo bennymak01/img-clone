@@ -1,0 +1,23 @@
+{
+  "name": "social-media-writer",
+  "version": "1.0.0",
+  "description": "Simple web app that uses OpenRouter (GPT-4o mini + Flux) to generate social media copy and an image from user keywords.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "openrouter",
+    "gpt-4o-mini",
+    "flux",
+    "social-media",
+    "generator"
+  ],
+  "author": "Benny MAK",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
